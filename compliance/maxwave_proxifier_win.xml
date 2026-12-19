@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+	<MASTER_PAD_VERSION_INFO>
+		<MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+		<MASTER_PAD_EDITOR>Manual</MASTER_PAD_EDITOR>
+		<MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://pad.asp-software.org</MASTER_PAD_INFO>
+	</MASTER_PAD_VERSION_INFO>
+	<Company_Info>
+		<Company_Name>PlayboyGorilla</Company_Name>
+		<Address_1 />
+		<Address_2 />
+		<City_Town>San Francisco</City_Town>
+		<State_Province />
+		<Zip_Postal_Code />
+		<Country>America</Country>
+		<Company_WebSite_URL>https://github.com/PlayboyGorilla/maxwave</Company_WebSite_URL>
+		<Contact_Info>
+			<Author_First_Name>PlayboyGorilla</Author_First_Name>
+			<Author_Last_Name>Developer</Author_Last_Name>
+			<Author_Email>gorilla.kanzi@gmail.com</Author_Email>
+			<Contact_First_Name>PlayboyGorilla</Contact_First_Name>
+			<Contact_Last_Name>Developer</Contact_Last_Name>
+			<Contact_Email>gorilla.kanzi@gmail.com</Contact_Email>
+		</Contact_Info>
+		<Support_Info>
+			<Sales_Email>gorilla.kanzi@gmail.com</Sales_Email>
+			<Support_Email>gorilla.kanzi@gmail.com</Support_Email>
+			<General_Email>gorilla.kanzi@gmail.com</General_Email>
+			<Sales_Phone />
+			<Support_Phone />
+			<General_Phone />
+			<Fax_Phone />
+		</Support_Info>
+	</Company_Info>
+	<Program_Info>
+		<Program_Name>Maxwave Proxifier</Program_Name>
+		<Program_Version>1.5.1</Program_Version>
+		<Program_Release_Month>12</Program_Release_Month>
+		<Program_Release_Day>19</Program_Release_Day>
+		<Program_Release_Year>2026</Program_Release_Year>
+		<Program_Cost_Dollars>0</Program_Cost_Dollars>
+		<Program_Cost_Other_Code />
+		<Program_Cost_Other />
+		<Program_Type>Freeware</Program_Type>
+		<Program_Release_Status>Minor Update</Program_Release_Status>
+		<Program_Install_Support>No Install Support</Program_Install_Support>
+		<Program_OS_Support>Win7 x64,Win8,Win10,Win11</Program_OS_Support>
+		<Program_Language>English,ChineseSimplified</Program_Language>
+		<Program_Change_Info>1. Proxy selection based on bandwidth measuring is enhanced. 2. Minor issues fixed.</Program_Change_Info>
+		<Program_Specific_Category>Internet</Program_Specific_Category>
+		<Program_Category_Class>Network &amp; Internet::Other</Program_Category_Class>
+		<Program_System_Requirements>64-bit Windows (x86_64). Administrator privileges are required only for system-wide TUN mode; local HTTP and SOCKS5 proxy modes work without Administrator privileges.</Program_System_Requirements>
+		<File_Info>
+			<File_Size_Bytes>34635914</File_Size_Bytes>
+			<File_Size_K>33824</File_Size_K>
+			<File_Size_MB>33.03</File_Size_MB>
+		</File_Info>
+		<Expire_Info>
+			<Has_Expire_Info>N</Has_Expire_Info>
+			<Expire_Count />
+			<Expire_Based_On>Days</Expire_Based_On>
+			<Expire_Other_Info />
+			<Expire_Month />
+			<Expire_Day />
+			<Expire_Year />
+		</Expire_Info>
+		<Includes_JAVA_VM>N</Includes_JAVA_VM>
+		<Includes_VB_Runtime>N</Includes_VB_Runtime>
+		<Includes_DirectX>N</Includes_DirectX>
+	</Program_Info>
+	<Program_Descriptions>
+		<English>
+			<Keywords>proxifier, proxy client, rule-based proxy, tunnel, VPN, SSH tunnel, SOCKS5, SOCKS4, HTTPS proxy, Shadowsocks, VMess, Trojan, AnyTLS, proxy chain, Clash, Surge, TUN mode, DoH, DoT, GeoIP, privacy, censorship circumvention</Keywords>
+			<Char_Desc_45>Fast rule-based multi-protocol proxy client.</Char_Desc_45>
+			<Char_Desc_80>Fast, free rule-based proxifier with SSH, SOCKS5, Shadowsocks, VMess &amp; Trojan.</Char_Desc_80>
+			<Char_Desc_250>Maxwave Proxifier is a free, ad-free, rule-based network proxifier written in C and C++. Route system traffic via SSH, HTTPS, SOCKS4/5, Shadowsocks, VMess, Trojan, AnyTLS, or IMAPTUN with proxy chains, TUN mode, Clash/Surge profiles, and DoH/DoT DNS.</Char_Desc_250>
+			<Char_Desc_450>Maxwave Proxifier is a lightweight, free, ad-free, rule-based tunneling and proxy client for Windows. Built with a C core and Qt C++ UI for high throughput and low memory usage, it supports SSH tunnels, HTTPS, SOCKS4/4a, SOCKS5 (with TLS), Shadowsocks, VMess, Trojan, AnyTLS, and IMAPTUN. Features include multi-hop proxy chains, proxy groups, system-wide TUN mode, local HTTP/SOCKS5 proxies, Clash YAML &amp; Surge profiles, and DoH/DoT.</Char_Desc_450>
+			<Char_Desc_2000>Maxwave Proxifier is a completely free, ad-free, rule-based network tunneling and proxifier application for Windows (x86_64). Engineered with a high-performance C forwarding core and a modern Qt C++ desktop interface, it delivers fast packet processing and low memory usage—even when loading rule sets with 100,000+ domains or IP addresses.
+
+Key Features:
+- Wide Protocol Support: SSH Tunnel (password and PEM public-key authentication), HTTPS/HTTP CONNECT, SOCKS4/4a, SOCKS5 and SOCKS5 over TLS, Shadowsocks (AEAD &amp; stream ciphers, UDP), VMess (TLS &amp; WebSocket), Trojan (TLS SNI, UDP), AnyTLS, and IMAPTUN.
+- Multi-Hop Proxy Chains &amp; Proxy Groups: Combine any number of proxy servers of any supported protocol into chains, and organize proxies into groups using select, url-test, fallback, load-balance, and bandwidth-based selection policies.
+- Flexible Traffic Capture: Operate in system-wide TUN mode, run local HTTP and SOCKS5 proxy servers, or enable HTTP Host and TLS SNI application-layer proxying.
+- Granular Rule-Based Routing: Route, direct-connect, or block connections by exact domain, domain suffix, domain keyword, wildcard, destination/source IP CIDR, GeoIP country, source/destination port, network protocol, application name, or executable path.
+- Strict DNS Privacy: Prevent DNS leaks with remote proxy DNS resolution and custom DNS over UDP, TCP, TLS (DoT), and HTTPS (DoH GET/POST).
+- Profile Management &amp; Network Awareness: Import local or remote Clash YAML, Surge (.conf), and Maxwave binary profiles, access community profiles, and automatically switch profiles per Ethernet or Wi-Fi network.
+- Real-Time Monitoring: Inspect active connections, upload/download traffic, matched routes, and live logs from the desktop control panel or system tray.
+
+Maxwave Proxifier collects zero user data; all server credentials, keys, and profiles stay strictly on your local device.</Char_Desc_2000>
+		</English>
+		<ChineseSimplified>
+			<Keywords>代理客户端, 规则代理, 隧道, VPN, SSH隧道, SOCKS5, Shadowsocks, VMess, Trojan, AnyTLS, 代理链, Clash, Surge, TUN模式, DoH, DoT, GeoIP, 隐私保护, 网络代理</Keywords>
+			<Char_Desc_45>高效免费的基于规则多协议网络代理与隧道客户端。</Char_Desc_45>
+			<Char_Desc_80>免费无广告的规则代理客户端，支持SSH、SOCKS5、Shadowsocks、VMess与Trojan。</Char_Desc_80>
+			<Char_Desc_250>Maxwave Proxifier是一款免费无广告的基于规则网络隧道与代理客户端，采用C语言内核与C++界面，高效低内存。支持SSH、HTTPS、SOCKS4/5、Shadowsocks、VMess、Trojan、AnyTLS与IMAPTUN，兼容Clash YAML与Surge配置，支持多级代理链、TUN模式及DoH/DoT。</Char_Desc_250>
+			<Char_Desc_450>Maxwave Proxifier是一款免费、无广告的Windows基于规则网络代理与隧道客户端。其转发核心采用C语言编写，图形界面采用Qt C++构建，具备极高执行效率与极低内存占用。支持SSH隧道、HTTPS/HTTP CONNECT、SOCKS4/4a、SOCKS5（含TLS）、Shadowsocks、VMess、Trojan、AnyTLS及IMAPTUN协议，并提供任意多级代理链、多种代理组策略、全局TUN模式、本地HTTP/SOCKS5服务、Clash YAML/Surge配置导入及DoH/DoT加密DNS。</Char_Desc_450>
+			<Char_Desc_2000>Maxwave Proxifier是一款完全免费、无广告的Windows（x86_64）基于规则网络代理与隧道客户端。应用使用C语言构造高性能数据转发内核，并以Qt C++构建桌面图形界面，与同类软件相比拥有更高的执行效率和更低的内存占用，即使加载包含10万条以上域名或IP地址的大型规则集依然快速流畅。
+
+主要特性：
+- 丰富的代理协议支持：SSH隧道（支持密码与PEM私钥认证）、HTTPS/HTTP CONNECT、SOCKS4/4a、SOCKS5及SOCKS5 over TLS、Shadowsocks、VMess（支持TLS与WebSocket）、Trojan、AnyTLS以及IMAPTUN协议。
+- 任意多级代理链与代理组：支持任意数量、任意协议组合的多级代理链，并提供手动选择（select）、延迟测速（url-test）、故障转移（fallback）、负载均衡（load-balance）及基于带宽测量的代理组策略。
+- 多种流量接管方式：支持系统级TUN模式、本地HTTP与SOCKS5代理服务，以及HTTP Host和TLS SNI应用层代理。
+- 精细化规则路由：支持按完整域名、域名后缀、域名关键字、通配符、源/目的CIDR IP、GeoIP国家、源/目的端口、网络协议、应用程序名称及可执行文件路径匹配，执行直连、代理、代理组或拒绝动作。
+- 严格隐私与DNS防泄漏：支持远端代理解析DNS及自定义DNS（UDP、TCP、DoT、DoH GET/POST），杜绝DNS泄漏。
+- 多配置与网络自动切换：兼容Clash YAML、Surge（.conf）与Maxwave二进制配置，支持本地/远程订阅与社区配置，并可根据以太网或Wi-Fi网络自动切换配置。
+- 实时连接与日志监控：可视化查看当前活动连接、上传/下载流量、路由命中情况及实时日志。
+
+Maxwave Proxifier不收集任何用户数据，所有服务器信息、密钥及配置文件均仅保存在本地设备中。</Char_Desc_2000>
+		</ChineseSimplified>
+	</Program_Descriptions>
+	<Web_Info>
+		<Application_URLs>
+			<Application_Info_URL>https://github.com/PlayboyGorilla/maxwave</Application_Info_URL>
+			<Application_Order_URL />
+			<!-- Note: Currently points to the Chinese UI screenshot hosted in the GitHub repo; replace with an English screenshot URL if desired -->
+			<Application_Screenshot_URL>https://raw.githubusercontent.com/PlayboyGorilla/maxwave/main/tutorial/profile_in_effect_zh.png</Application_Screenshot_URL>
+			<Application_Icon_URL>https://raw.githubusercontent.com/PlayboyGorilla/maxwave/refs/heads/main/compliance/maxwaveproxifier_icon.png</Application_Icon_URL>
+			<Application_XML_File_URL>https://raw.githubusercontent.com/PlayboyGorilla/maxwave/refs/heads/main/compliance/maxwave_proxifier_win.xml</Application_XML_File_URL>
+		</Application_URLs>
+		<Download_URLs>
+			<Primary_Download_URL>https://github.com/PlayboyGorilla/maxwave/releases/download/MaxwaveProxifier_for_PC_v1.5.1/Maxwave_Proxifier_For_Win_x86_64_v1_5_1.zip</Primary_Download_URL>
+			<Secondary_Download_URL />
+			<Additional_Download_URL_1 />
+			<Additional_Download_URL_2 />
+		</Download_URLs>
+	</Web_Info>
+	<Permissions>
+		<Distribution_Permissions>Maxwave Proxifier is distributed as completely free, ad-free Freeware. Redistribution of the unmodified official release archive is permitted with attribution to PlayboyGorilla and a link to https://github.com/PlayboyGorilla/maxwave.</Distribution_Permissions>
+		<EULA>Maxwave Proxifier is provided free of charge "as is", without warranty of any kind. All user configurations, proxy credentials, and certificates are stored strictly on the local device and no user data is collected. Privacy Policy: https://github.com/PlayboyGorilla/maxwave/blob/main/privacy_policy_maxwave_proxifier.txt</EULA>
+	</Permissions>
+</XML_DIZ_INFO>
